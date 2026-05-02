@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Emanet.Api/Emanet.Api.csproj" />
+    <Project Path="src/Emanet.Core/Emanet.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Emanet.Api.Tests/Emanet.Api.Tests.csproj" />
+    <Project Path="tests/Emanet.Core.Tests/Emanet.Core.Tests.csproj" />
+  </Folder>
+</Solution>
